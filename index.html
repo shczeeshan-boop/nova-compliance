@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/inter-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -26,21 +26,15 @@
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="in">
-  <div>
-    <p class="chip">AI governance, risk, trust</p>
-    <h1>Compliance, without the complexity.</h1>
-    <p class="lead">AI-powered compliance for modern businesses. Monitor regulations, detect risks and stay ahead, all in one secure platform.</p>
-    <div class="act"><a class="btn" href="get-started.html">Get started</a><a class="btn alt" href="dashboard.html">Try the live demo</a></div>
-  </div>
-  <div class="scan" id="scan" aria-label="Example of NOVA at work" role="group">
-    <div class="sh"><span>From rule to action</span><button type="button" id="replay" class="link">Replay</button></div>
-    <ol><li data-s="0"><button type="button">Rule changed</button></li><li data-s="1"><button type="button">Risk found</button></li><li data-s="2"><button type="button">Action set</button></li></ol>
-    <div id="scene"></div>
-  </div>
-</div></section>
+<section class="hero"><div class="glow" aria-hidden="true"></div>
+  <p class="chip">AI governance, risk, trust</p>
+  <h1>Compliance, without the complexity.</h1>
+  <p class="lead">AI-powered compliance for modern businesses. Monitor regulations, detect risks and stay ahead, all in one secure platform.</p>
+  <div class="act"><a class="btn" href="get-started.html">Get started</a><a class="btn alt" href="dashboard.html">Try the live demo</a></div>
+  <a class="shot" href="dashboard.html" aria-label="Open the dashboard demo"><img src="assets/dashboard.webp?v=3" width="2160" height="1290" alt="NOVA dashboard with risk flow, team activity, open risks and readiness"><span class="tag">Open the live demo</span></a>
+</section>
 
-<section class="in stats" aria-label="Results"><div><b>500+</b><span>Businesses trust NOVA</span></div><div><b>70%</b><span>Faster compliance cycles</span></div><div><b>99.9%</b><span>Data security and uptime</span></div></section>
+<section class="stats" aria-label="Results"><div><b>500+</b><span>Businesses trust NOVA</span></div><div><b>70%</b><span>Faster compliance cycles</span></div><div><b>99.9%</b><span>Data security and uptime</span></div></section>
 
 <section class="sec" id="platform"><div class="in">
   <div class="hd"><h2>One platform for the whole compliance cycle</h2><p>Rules change every week. NOVA reads them, checks them against how you work, and tells you what to do next.</p></div>
@@ -58,16 +52,21 @@
   <p class="note">A starting point, not legal advice. Your own duties depend on the details of your business.</p>
 </div></section>
 
-<section class="sec" id="how"><div class="in">
-  <div class="hd"><h2>Always one step ahead</h2><p>Most teams can start with the tools and documents they already have.</p></div>
+<section class="sec" id="how"><div class="in how">
+  <div><h2>Always one step ahead</h2><p class="sub">Most teams can start with the tools and documents they already have.</p>
   <ol class="steps">
-    <li><svg class="i" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 14h6v6h-6zM10 7h7v7"/></svg><h3>Connect</h3><p>Link your files, tickets and cloud tools. NOVA builds a live list of your models, vendors and policies.</p></li>
-    <li><svg class="i" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg><h3>Map</h3><p>Every item is matched to the rules that apply to it, so nothing sits outside the picture.</p></li>
-    <li><svg class="i" viewBox="0 0 24 24"><path d="M3 20h6v-6h6V8h6V3"/></svg><h3>Act</h3><p>Your team gets short, dated actions. The evidence is saved as the work is done.</p></li>
-  </ol>
+    <li><span class="tile"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 14h6v6h-6zM10 7h7v7"/></svg></span><div><h3>Connect</h3><p>Link your files, tickets and cloud tools. NOVA builds a live list of your models, vendors and policies.</p></div></li>
+    <li><span class="tile"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg></span><div><h3>Map</h3><p>Every item is matched to the rules that apply to it, so nothing sits outside the picture.</p></div></li>
+    <li><span class="tile"><svg class="i" viewBox="0 0 24 24"><path d="M3 20h6v-6h6V8h6V3"/></svg></span><div><h3>Act</h3><p>Your team gets short, dated actions. The evidence is saved as the work is done.</p></div></li>
+  </ol></div>
+  <div class="stage"><div class="scan" id="scan" aria-label="Example of NOVA at work" role="group">
+    <div class="sh"><span>From rule to action</span><button type="button" id="replay" class="link">Replay</button></div>
+    <ol><li data-s="0"><button type="button">Rule changed</button></li><li data-s="1"><button type="button">Risk found</button></li><li data-s="2"><button type="button">Action set</button></li></ol>
+    <div id="scene"></div>
+  </div></div>
 </div></section>
 
-<section class="calc"><div class="in">
+<section class="in"><div class="calc">
   <div><h2>See how much sooner you could be ready</h2><label for="wk">How long does your audit cycle take today?</label><input id="wk" type="range" min="2" max="26" value="12"><p id="wkt" aria-live="polite"></p></div>
   <div class="bars" aria-hidden="true"><div><span>Today</span><i id="b1"></i><b id="n1"></b></div><div><span>With NOVA</span><i id="b2"></i><b id="n2"></b></div><p>Estimate, based on cycles that are 70% faster.</p></div>
 </div></section>
@@ -77,18 +76,13 @@
   <div class="role" id="role" aria-live="polite"></div>
 </div></section>
 
-<section class="demo"><div class="in">
-  <div><h2>Try the real thing</h2><p>Open the demo workspace. Close a risk, compare a rule, move cards on the board. Nothing to install and no account.</p><a class="btn" href="dashboard.html">Open the dashboard</a></div>
-  <a class="shot" href="dashboard.html" aria-label="Open the dashboard demo"><img src="assets/dashboard.webp" width="1366" height="768" alt="NOVA dashboard with open risks, framework readiness and rule changes" loading="lazy"></a>
-</div></section>
-
 <section class="sec" id="security"><div class="in two">
   <div class="hd"><h2>Your data stays yours</h2><p>Compliance data is sensitive, so protection is part of the design and not an extra.</p></div>
   <dl>
-    <div><dt>Encrypted everywhere</dt><dd>Data is encrypted when it is stored and when it moves.</dd></div>
-    <div><dt>Clear roles</dt><dd>People see what their job needs. Auditors get read-only access.</dd></div>
-    <div><dt>Full history</dt><dd>Every change keeps a name, a date and the version before it.</dd></div>
-    <div><dt>People decide</dt><dd>AI suggests the match and the action. A person approves it.</dd></div>
+    <div><span class="tile" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M6 11h12v9H6zM8 11V8a4 4 0 0 1 8 0v3"/></svg></span><dt>Encrypted everywhere</dt><dd>Data is encrypted when it is stored and when it moves.</dd></div>
+    <div><span class="tile" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M8 4h8v8H8zM5 21v-5h14v5"/></svg></span><dt>Clear roles</dt><dd>People see what their job needs. Auditors get read-only access.</dd></div>
+    <div><span class="tile" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 7v5l3 2M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4"/></svg></span><dt>Full history</dt><dd>Every change keeps a name, a date and the version before it.</dd></div>
+    <div><span class="tile" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></span><dt>People decide</dt><dd>AI suggests the match and the action. A person approves it.</dd></div>
   </dl>
 </div></section>
 
@@ -106,7 +100,7 @@
   </div>
 </div></section>
 
-<section class="cta"><div class="in"><h2>Stay one step ahead.</h2><div class="act"><a class="btn" href="get-started.html">Get started</a><a class="btn alt" href="dashboard.html">Try the demo</a></div></div></section>
+<section class="in"><div class="cta"><h2>Stay one step ahead.</h2><p>See the rules that matter to you in under a minute.</p><div class="act"><a class="btn" href="get-started.html">Get started</a><a class="btn alt" href="dashboard.html">Try the demo</a></div></div></section>
 </main>
 
 <footer><div class="in">
@@ -114,6 +108,6 @@
   <nav aria-label="Footer"><a href="#platform">Platform</a><a href="#rules">Find your rules</a><a href="#security">Security</a><a href="#faq">Questions</a><a href="dashboard.html">Demo</a></nav>
   <p>© 2026 NOVA. A concept brand. Figures and product data are samples.</p>
 </div></footer>
-<script src="assets/main.js?v=2" defer></script>
+<script src="assets/main.js?v=3" defer></script>
 </body>
 </html>

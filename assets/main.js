@@ -35,7 +35,7 @@ if ($('frames')) {
 if ($('scan')) {
   const SC = [
     '<div><small>EU AI Act, today</small><h3>New logging duty for high-risk AI</h3><div class="bx"><small>Before</small>Keep records <del>by hand</del>.</div><div class="bx n"><small>After</small>Keep records <ins>automatically</ins>.</div></div>',
-    '<div><small>Checked 9 models</small><h3>Two models do not keep logs</h3><div class="kv"><span>Hiring model</span><span class="dot">Needs logs</span></div><div class="kv"><span>Credit scoring model</span><span class="dot">Needs logs</span></div><div class="kv"><span>Support assistant</span><span class="dot" style="--c:var(--blk)">Covered</span></div></div>',
+    '<div><small>Checked 9 models</small><h3>Two models do not keep logs</h3><div class="kv"><span>Hiring model</span><span class="s red">Needs logs</span></div><div class="kv"><span>Credit scoring model</span><span class="s red">Needs logs</span></div><div class="kv"><span>Support assistant</span><span class="s green">Covered</span></div></div>',
     '<div><small>One action, one owner, one date</small><h3>Turn on automatic logs</h3><div class="kv"><span>Owner</span><span>Arjun Mehta</span></div><div class="kv"><span>Due</span><span>26 January</span></div><div class="kv"><span>Evidence</span><span>Saved when done</span></div></div>',
   ];
   let t, at = 0;
@@ -43,7 +43,8 @@ if ($('scan')) {
   const run = () => { clearInterval(t); show(0); t = setInterval(() => { if (at === 2) clearInterval(t); else show(at + 1); }, 2400); };
   all('li', $('scan')).forEach((l, i) => { l.firstElementChild.onclick = () => { clearInterval(t); show(i); }; });
   $('replay').onclick = run;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) show(0); else run();
+  show(0);
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); run(); } }, { threshold: 0.6 }).observe($('scan'));
 }
 
 // Platform tabs
@@ -56,7 +57,7 @@ if ($('tabs')) {
   ];
   const P = [
     () => `<div class="card"><small>DORA, sample text</small><h3>Clearer wording on supplier exit plans</h3><div class="seg" role="group" aria-label="Text version"><button type="button" data-t="0" aria-pressed="false">Before</button><button type="button" data-t="1" aria-pressed="true">After</button></div><p class="bx n" id="tx" style="margin:12px 0 0;min-height:66px"></p></div>`,
-    () => `<div class="card"><small>3 gaps found</small><h3>Open a gap to see why</h3>${[['Hiring model has no human review', 'var(--red)', 'High', 'A person must be able to check and change the result.'], ['CloudVault has no exit plan', 'var(--cy)', 'Medium', 'A critical supplier needs a tested way out.'], ['Chat logs have no end date', 'var(--cy)', 'Medium', 'Personal data needs a clear deletion date.']].map(([t, c, s, w], i) => `<button type="button" class="rk" aria-expanded="${!i}"><span>${t}</span><span class="dot" style="--c:${c}">${s}</span></button><div${i ? ' hidden' : ''}>${w}</div>`).join('')}</div>`,
+    () => `<div class="card"><small>3 gaps found</small><h3>Open a gap to see why</h3>${[['Hiring model has no human review', 'red', 'High', 'A person must be able to check and change the result.'], ['CloudVault has no exit plan', 'blue', 'Medium', 'A critical supplier needs a tested way out.'], ['Chat logs have no end date', 'blue', 'Medium', 'Personal data needs a clear deletion date.']].map(([t, c, s, w], i) => `<button type="button" class="rk" aria-expanded="${!i}"><span>${t}</span><span class="s ${c}">${s}</span></button><div${i ? ' hidden' : ''}>${w}</div>`).join('')}</div>`,
     () => `<div class="card"><small id="pt"></small><div class="mt"><i id="pb"></i></div>${[['Approve the data policy', '12 Jan', 1], ['Add a reviewer to the hiring model', '14 Jan', 0], ['Test the CloudVault exit plan', '22 Jan', 0], ['Set an end date for chat logs', '30 Jan', 0]].map(([t, d, k]) => `<label class="tk"><input type="checkbox"${k ? ' checked' : ''}><span>${t}</span><em>${d}</em></label>`).join('')}</div>`,
     () => `<div class="card"><small>Evidence for</small><div class="seg" role="group" aria-label="Framework" style="margin:8px 0 12px">${['EU AI Act', 'GDPR', 'SOC 2'].map((f, i) => `<button type="button" data-e="${i}" aria-pressed="${!i}">${f}</button>`).join('')}</div><div id="ev"></div></div>`,
   ];
