@@ -4,29 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dashboard demo | NOVA</title>
-<meta name="description" content="A demo of the NOVA dashboard with sample data.">
-<meta property="og:title" content="Dashboard demo | NOVA">
-<meta property="og:description" content="A demo of the NOVA dashboard with sample data.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://shczeeshan-boop.github.io/nova-compliance/dashboard.html">
-<meta property="og:image" content="https://shczeeshan-boop.github.io/nova-compliance/assets/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="An interactive demo of the NOVA compliance dashboard with sample data.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/inter-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/app.css?v=2">
 </head>
-<body style="background:#F4F4F2">
-
-<div class="pg" style="background:#F4F4F2"><div style="display:flex;flex-wrap:wrap;min-height:1000px">
-<aside class="side"><a href="index.html" aria-label="NOVA home" class="sl" style="text-decoration:none"><span style="display:inline-flex;align-items:center;gap:9.2px;color:#262528"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 60 60" style="display:block;flex:none;"><rect x="0" y="18" width="26" height="42" fill="#262528"></rect><rect x="34" y="0" width="26" height="42" fill="#262528"></rect></svg><span style="font-size:25.2px;line-height:1;font-weight:500;letter-spacing:-.02em">NOVA</span></span></a><nav aria-label="Workspace"><a href="dashboard.html" style="display:flex;gap:14px;align-items:center;min-height:48px;padding:0 24px;text-decoration:none;font-size:16px;background:#171717;color:#fff"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" style="display:block;flex:none"><path d="M4 4h7v9H4zM13 4h7v5h-7zM4 15h7v5H4zM13 11h7v9h-7z"/></svg>Overview</a><a href="#risks" style="display:flex;gap:14px;align-items:center;min-height:48px;padding:0 24px;text-decoration:none;font-size:16px;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" style="display:block;flex:none"><path d="M4 20V10h6v10zM14 14V4h6v10zM14 18v2h6v-2"/></svg>Open risks</a><a href="#readiness" style="display:flex;gap:14px;align-items:center;min-height:48px;padding:0 24px;text-decoration:none;font-size:16px;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" style="display:block;flex:none"><path d="M4 21V12h4v9M10 21V7h4v14M16 21V3h4v18"/></svg>Readiness</a><a href="rule-change.html" style="display:flex;gap:14px;align-items:center;min-height:48px;padding:0 24px;text-decoration:none;font-size:16px;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" style="display:block;flex:none"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg>Rule changes</a></nav></aside>
-<main class="dm" style="flex:999 1 620px;padding:24px;display:grid;gap:16px;align-content:start">
-<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Filter open risks</label><input id="q" placeholder="Filter open risks" style="flex:1 1 280px;height:48px;border:1px solid #E4E4E6;border-radius:0;background:#fff;padding:0 16px;font:inherit;font-size:16px;color:#262528"><button id="export" type="button" class="btn" style="background:#171717;color:#fff;min-height:48px;padding:0 20px;font-size:16px">Export CSV</button></div>
-<section class="d1" style="position:relative;padding:36px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;gap:32px"><span class="ds" aria-hidden="true" style="position:absolute;right:0;top:0;width:12%;height:64px;background:#FE4319"></span><div><h1 style="font-size:44px;line-height:1.08;max-width:560px">Good morning, Maya. Two rules changed.</h1><p style="margin-top:12px;color:#55555b">Sample workspace, 12 January</p></div><div style="display:flex;gap:40px;flex-wrap:wrap"><div><b style="font-size:36px;line-height:1.1;font-weight:500;letter-spacing:-.02em;display:block">4</b><span style="color:#55555b;font-size:15px">Open risks</span></div><div><b style="font-size:36px;line-height:1.1;font-weight:500;letter-spacing:-.02em;display:block">2</b><span style="color:#55555b;font-size:15px">Rule changes</span></div><div><b style="font-size:36px;line-height:1.1;font-weight:500;letter-spacing:-.02em;display:block">86%</b><span style="color:#55555b;font-size:15px">Controls in place</span></div></div></section>
-<div style="display:flex;flex-wrap:wrap;gap:16px"><section id="risks" style="flex:3 1 520px;background:#fff;padding:28px;overflow-x:auto"><h2 style="font-size:24px;margin-bottom:8px">Open risks</h2><div style="min-width:560px"><table class="t"><thead><tr><th scope="col" style="width:40%">Open risk</th><th scope="col" style="width:15%">Framework</th><th scope="col" style="width:15%">Severity</th><th scope="col" style="width:18%">Owner</th><th scope="col" style="width:12%">Due</th></tr></thead><tbody><tr><th scope="row" style="font-weight:500">Hiring model has no human review step</th><td>EU AI Act</td><td><span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap"><span style="width:9px;height:14px;background:#FE4319"></span>High</span></td><td>People operations</td><td style="white-space:nowrap">14 Jan</td></tr><tr><th scope="row" style="font-weight:500">Vendor contract missing exit plan</th><td>DORA</td><td><span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap"><span style="width:9px;height:14px;background:#01CCF7"></span>Medium</span></td><td>Procurement</td><td style="white-space:nowrap">22 Jan</td></tr><tr><th scope="row" style="font-weight:500">Retention period not set for chat logs</th><td>GDPR</td><td><span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap"><span style="width:9px;height:14px;background:#01CCF7"></span>Medium</span></td><td>Support</td><td style="white-space:nowrap">30 Jan</td></tr><tr><th scope="row" style="font-weight:500">Access review overdue for two admins</th><td>SOC 2</td><td><span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap"><span style="width:9px;height:14px;background:#A9B8C6"></span>Low</span></td><td>IT security</td><td style="white-space:nowrap">6 Feb</td></tr></tbody></table></div><p id="none" hidden class="mut" style="padding-top:16px">No open risk matches that.</p></section>
-<section id="readiness" style="flex:2 1 300px;background:#fff;padding:28px"><h2 style="font-size:24px;margin-bottom:20px">Framework readiness</h2><div style="display:grid;gap:22px"><div><div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-bottom:8px"><span>EU AI Act</span><span class="mut">18 of 25 controls</span></div><div style="height:18px;background:#F4F4F2"><div style="height:18px;width:72%;background:#FE4319"></div></div></div><div><div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-bottom:8px"><span>GDPR</span><span class="mut">38 of 40 controls</span></div><div style="height:18px;background:#F4F4F2"><div style="height:18px;width:95%;background:#171717"></div></div></div><div><div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-bottom:8px"><span>DORA</span><span class="mut">24 of 30 controls</span></div><div style="height:18px;background:#F4F4F2"><div style="height:18px;width:80%;background:#01CCF7"></div></div></div><div><div style="display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-bottom:8px"><span>SOC 2</span><span class="mut">45 of 50 controls</span></div><div style="height:18px;background:#F4F4F2"><div style="height:18px;width:90%;background:#01CCF7"></div></div></div></div></section></div>
-<section style="background:#fff;padding:28px"><h2 style="font-size:24px;margin-bottom:8px">Rule changes</h2><div style="display:flex;gap:20px;align-items:center;padding:18px 0;border-top:1px solid #E4E4E6;flex-wrap:wrap"><span style="width:20px;height:32px;background:#FE4319;flex:none"></span><span style="flex:1 1 300px;font-weight:500">New logging duty for high-risk AI systems</span><span class="mut" style="font-size:15px">EU AI Act, affects 2 systems</span><a href="rule-change.html" style="display:inline-flex;align-items:center;min-height:44px">Compare text</a></div><div style="display:flex;gap:20px;align-items:center;padding:18px 0;border-top:1px solid #E4E4E6;flex-wrap:wrap"><span style="width:20px;height:32px;background:#01CCF7;flex:none"></span><span style="flex:1 1 300px;font-weight:500">Clearer wording on supplier exit plans</span><span class="mut" style="font-size:15px">DORA, affects 1 vendor</span><span style="display:inline-flex;align-items:center;min-height:44px">Reviewed</span></div></section>
-</main></div></div>
-<script src="assets/main.js" defer></script>
+<body>
+<div class="app">
+  <aside id="side">
+    <a class="logo" href="index.html" aria-label="NOVA website"><svg viewBox="0 0 60 60" width="20" height="20" aria-hidden="true"><path d="M0 18h26v42H0zM34 0h26v42H34z"/></svg>NOVA</a>
+    <nav id="nav" aria-label="Dashboard"></nav>
+    <div class="who"><span class="av">MR</span><span>Maya Rao<small>Sample workspace</small></span></div>
+    <button id="reset" class="link" type="button">Reset demo data</button>
+  </aside>
+  <div class="body">
+    <header>
+      <button id="burger" class="ib" type="button" aria-label="Menu" aria-expanded="false" aria-controls="side"></button>
+      <h1 id="title">Overview</h1>
+      <div class="search"><label for="find" class="sr">Search everything</label><input id="find" type="search" placeholder="Search everything" autocomplete="off"><kbd>/</kbd><div id="hits" class="pop" hidden></div></div>
+      <div class="rel"><button id="bell" class="ib" type="button" aria-label="Alerts" aria-expanded="false"></button><div id="alerts" class="pop right" hidden></div></div>
+      <button id="new" class="btn" type="button">New risk</button>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>This demo needs JavaScript.</noscript>
+<script src="assets/app.js?v=2" defer></script>
 </body>
 </html>

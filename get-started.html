@@ -4,27 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Get started | NOVA</title>
-<meta name="description" content="See NOVA with the rules you follow.">
-<meta property="og:title" content="Get started | NOVA">
-<meta property="og:description" content="See NOVA with the rules you follow.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://shczeeshan-boop.github.io/nova-compliance/get-started.html">
-<meta property="og:image" content="https://shczeeshan-boop.github.io/nova-compliance/assets/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Answer three short questions and see the rules that apply to you.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/inter-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 </head>
-<body style="background:#fff">
-
-<div class="pg"><div style="display:flex;flex-wrap:wrap;min-height:900px"><div style="flex:1 1 460px;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:40px clamp(20px,5cqw,64px)"><a href="index.html" aria-label="NOVA home" style="text-decoration:none"><span style="display:inline-flex;align-items:center;gap:9.9px;color:#262528"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 60 60" style="display:block;flex:none;"><rect x="0" y="18" width="26" height="42" fill="#262528"></rect><rect x="34" y="0" width="26" height="42" fill="#262528"></rect></svg><span style="font-size:27.0px;line-height:1;font-weight:500;letter-spacing:-.02em">NOVA</span></span></a>
-<div style="max-width:460px;width:100%"><h1 style="font-size:clamp(36px,4cqw,46px);line-height:1.08;margin-bottom:16px">See NOVA with your own rules</h1><p class="mut" style="margin-bottom:36px">Tell us where you work. We will set up a workspace that shows the frameworks you follow.</p>
-<span class="if" data-if="sent" hidden><div style="background:#DCEEFE;padding:28px"><h2 style="font-size:26px;margin-bottom:8px">Thank you, <span data-name></span></h2><p>NOVA is a concept project, so nothing was sent or saved.</p></div></span>
-<span class="if" data-if="form"><form data-submit="send" style="display:grid;gap:20px"><div style="display:grid;gap:8px"><label for="name" style="font-size:15px">Your name</label><input id="name" name="name" type="text" required autocomplete="name" style="font:inherit;font-size:17px;height:56px;border:1px solid #8b8b91;border-radius:0;padding:0 16px;width:100%;color:#262528;background:#fff"></div><div style="display:grid;gap:8px"><label for="email" style="font-size:15px">Work email</label><input id="email" name="email" type="email" required autocomplete="email" style="font:inherit;font-size:17px;height:56px;border:1px solid #8b8b91;border-radius:0;padding:0 16px;width:100%;color:#262528;background:#fff"></div>
-<div style="display:grid;gap:8px"><label for="region" style="font-size:15px">Where you operate</label><select id="region" style="font:inherit;font-size:17px;height:56px;border:1px solid #8b8b91;border-radius:0;padding:0 14px;background:#fff;color:#262528;width:100%"><option>European Union</option><option>United Kingdom</option><option>United States</option><option>India</option><option>Several regions</option></select></div>
-<button class="btn" type="submit" style="background:#171717;color:#fff;padding:0 26px 0 20px;justify-self:start;margin-top:8px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 60 60" style="display:block;flex:none;"><rect x="0" y="18" width="26" height="42" fill="currentColor"></rect><rect x="34" y="0" width="26" height="42" fill="currentColor"></rect></svg>Get started</button><p class="mut" style="font-size:14px">Concept project. This form does not send or store anything.</p></form></span></div><p class="mut" style="font-size:15px">© 2026 NOVA</p></div>
-<div class="g0" aria-hidden="true" style="flex:1 1 380px;min-height:420px;"></div></div></div>
-<script src="assets/main.js" defer></script>
+<body class="gs">
+<div class="gl">
+  <a class="logo" href="index.html" aria-label="NOVA home"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M0 18h26v42H0zM34 0h26v42H34z"/></svg>NOVA</a>
+  <main><div class="prog" aria-hidden="true"><i></i><i></i><i></i></div>
+  <form id="wiz" novalidate>
+    <section data-step="0"><h1 tabindex="-1">Where do you operate?</h1><p>Choose all that fit.</p><fieldset><legend class="sr">Regions</legend><div id="where"></div></fieldset></section>
+    <section data-step="1" hidden><h1 tabindex="-1">What do you do?</h1><p>This tells us which rules to look at.</p><fieldset><legend class="sr">Activities</legend><div id="what"></div></fieldset></section>
+    <section data-step="2" hidden><h1 tabindex="-1" id="res">Your rules</h1><p id="resp"></p><ul id="mine"></ul><div class="fl"><label for="em">Work email, to save this list</label><input id="em" type="email" autocomplete="email" placeholder="you@company.com" aria-describedby="err"></div></section>
+    <section data-step="3" hidden><h1 tabindex="-1">Thank you</h1><p>NOVA is a concept project, so nothing was sent or saved. You can explore the full demo right now.</p><a class="btn" href="dashboard.html">Open the dashboard</a></section>
+    <p id="err" role="alert"></p>
+    <div class="act" id="wa"><button class="btn" type="submit" id="nx">Continue</button><button class="btn alt" type="button" id="bk" hidden>Back</button></div>
+  </form></main>
+  <p class="note">Concept project. This form does not send or store anything.</p>
+</div>
+<div class="gr" aria-hidden="true"></div>
+<script src="assets/main.js?v=2" defer></script>
 </body>
 </html>

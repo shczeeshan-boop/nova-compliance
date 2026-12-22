@@ -1,15 +1,16 @@
 # NOVA
 
-Website for NOVA, a concept brand for an AI compliance platform.
+Website and interactive dashboard demo for NOVA, a concept brand for an AI compliance platform.
 
 Live site: https://shczeeshan-boop.github.io/nova-compliance/
 
 Plain HTML, CSS and JavaScript. No build step: edit the files and push to update the site.
 
 - `index.html`: home page
-- `get-started.html`: sign-up form (concept only, it sends nothing)
-- `dashboard.html`: product demo with sample data
-- `rule-change.html`: rule comparison demo
-- `assets/`: styles, script, fonts and images
+- `get-started.html`: three-step guide (concept only, it sends nothing)
+- `dashboard.html`: dashboard demo with eight pages
+- `rule-change.html`: forwards old links to the dashboard
+- `assets/style.css`, `assets/main.js`: website
+- `assets/app.css`, `assets/app.js`: dashboard
 
-Figures and product data are samples. The Inter typeface is by Rasmus Andersson, under the SIL Open Font License.
+Figures, people and product data are samples. Dashboard changes are kept only in the visitor's own browser. The Inter typeface is by Rasmus Andersson, under the SIL Open Font License.
